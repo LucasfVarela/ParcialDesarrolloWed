@@ -1,0 +1,151 @@
+
+  .container {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px;
+  }
+
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+  }
+
+  .header h1 {
+    margin: 0;
+    font-size: 28px;
+    color: #333;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+  }
+
+  .btn-primary {
+    background-color: #007bff;
+    color: white;
+  }
+
+  .btn-primary:hover {
+    background-color: #0056b3;
+  }
+
+  .loading {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+  }
+
+  .table-container {
+    overflow-x: auto;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .photo-table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .photo-table thead {
+    background-color: #f8f9fa;
+  }
+
+  .photo-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #dee2e6;
+  }
+
+  .photo-table td {
+    padding: 15px;
+    border-bottom: 1px solid #dee2e6;
+    vertical-align: middle;
+  }
+
+  .photo-table tbody tr:hover {
+    background-color: #f8f9fa;
+  }
+
+  .photo-thumbnail {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 5px;
+    display: block;
+  }
+
+  .photo-title {
+    max-width: 400px;
+    word-wrap: break-word;
+  }
+
+  .photo-actions {
+    display: flex;
+    gap: 10px;
+  }
+
+  .btn-edit {
+    background-color: #28a745;
+    color: white;
+    padding: 8px 15px;
+  }
+
+  .btn-edit:hover {
+    background-color: #218838;
+  }
+
+  .btn-delete {
+    background-color: #dc3545;
+    color: white;
+    padding: 8px 15px;
+  }
+
+  .btn-delete:hover {
+    background-color: #c82333;
+  }
+
+  .empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+
+  .empty-state p {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+  }
+
+  @media (max-width: 768px) {
+    .photo-table {
+      font-size: 14px;
+    }
+
+    .photo-table th,
+    .photo-table td {
+      padding: 10px;
+    }
+
+    .photo-thumbnail {
+      width: 50px;
+      height: 50px;
+    }
+
+    .photo-actions {
+      flex-direction: column;
+      gap: 5px;
+    }
+  }

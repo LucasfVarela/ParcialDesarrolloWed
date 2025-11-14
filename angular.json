@@ -3,7 +3,7 @@
   "version": 1,
   "newProjectRoot": "projects",
   "projects": {
-    "ProyectoWeb-angular": {
+    "2doParcial-Angular": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -56,10 +56,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "ProyectoWeb-angular:build:production"
+              "buildTarget": "2doParcial-Angular:build:production"
             },
             "development": {
-              "buildTarget": "ProyectoWeb-angular:build:development"
+              "buildTarget": "2doParcial-Angular:build:development"
             }
           },
           "defaultConfiguration": "development"

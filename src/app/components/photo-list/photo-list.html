@@ -1,0 +1,57 @@
+
+<div class="container">
+  <div class="header">
+    <h1>Gestor de Fotos</h1>
+    <button class="btn btn-primary" (click)="onAdd()">
+      <span>➕</span> Nueva Foto
+    </button>
+  </div>
+
+  <div *ngIf="loading" class="loading">
+    Cargando fotos...
+  </div>
+
+  <app-photo-form
+    *ngIf="showForm"
+    [photo]="selectedPhoto"
+    (onSubmit)="onFormSubmit($event)"
+    (onCancel)="onFormCancel()"
+  ></app-photo-form>
+
+  <div class="table-container" *ngIf="!loading && !showForm">
+    <table class="photo-table">
+      <thead>
+        <tr>
+          <th>Miniatura</th>
+          <th>Título</th>
+          <th>Album ID</th>
+          <th>ID</th>
+          <th>Acciones</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let photo of photos">
+          <td>
+            <img [src]="photo.thumbnailUrl" [alt]="photo.title" class="photo-thumbnail">
+          </td>
+          <td class="photo-title">{{ photo.title }}</td>
+          <td>{{ photo.albumId }}</td>
+          <td>{{ photo.id }}</td>
+          <td class="photo-actions">
+            <button class="btn btn-edit" (click)="onEdit(photo)">
+              Editar
+            </button>
+            <button class="btn btn-delete" (click)="onDelete(photo.id)">
+              Eliminar
+            </button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div *ngIf="!loading && !showForm && photos.length === 0" class="empty-state">
+    <p>No hay fotos disponibles</p>
+    <button class="btn btn-primary" (click)="onAdd()">Agregar primera foto</button>
+  </div>
+</div>
